@@ -1,0 +1,21 @@
+product {
+    border: 2px #59b971 solid;
+    margin: 20px;
+    padding: 20px;
+    box-shadow: 2px 2px 10px #59b971;
+}
+
+.orders {
+    border: 2px #59b971 solid;
+    margin: 20px;
+    padding: 20px;
+}
+
+h1 {
+    color: #59b971;
+    text-shadow: 2px 2px #295835;
+}
+
+.price {
+    color: #295835;
+}
